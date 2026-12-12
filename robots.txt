@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gh-max-hub.github.io/ansiba/sitemap.xml
